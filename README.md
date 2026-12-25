@@ -12,7 +12,7 @@
 
 很高兴你可以来到我的主页，正如你所见，我是一名软件开发者，当然，大部分是基于 Vibe Coding，我还是一名资深二次元，如果你感兴趣的话，你可以联系我与我交流！
 
-邮箱：[churan1437@outlook.com](mailto:churan1437@outlook.com)
+邮箱：[churan1437@qq.com](mailto:churan1437@qq.com)
 博客：<https://www.churan.online>
 
 ### 以下是我的项目
