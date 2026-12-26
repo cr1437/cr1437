@@ -35,7 +35,7 @@
 
 Glad you dropped by my profile. As you can see, I'm a software developer — mostly working with Vibe Coding — and a long-time ACG (anime, comic & games) fan. If you're interested, feel free to get in touch and say hi!
 
-Email: [churan1437@outlook.com](mailto:churan1437@outlook.com)
+Email: [churan1437@qq.com](mailto:churan1437@outlook.com)
 Blog: <https://www.churan.online>
 
 ### My projects
